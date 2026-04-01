@@ -1,0 +1,14 @@
+C:\Users\alexander.blom1\Desktop\Programmering2\VendingMachine\VendingMachine\bin\Debug\net8.0\VendingMachine.exe
+C:\Users\alexander.blom1\Desktop\Programmering2\VendingMachine\VendingMachine\bin\Debug\net8.0\VendingMachine.deps.json
+C:\Users\alexander.blom1\Desktop\Programmering2\VendingMachine\VendingMachine\bin\Debug\net8.0\VendingMachine.runtimeconfig.json
+C:\Users\alexander.blom1\Desktop\Programmering2\VendingMachine\VendingMachine\bin\Debug\net8.0\VendingMachine.dll
+C:\Users\alexander.blom1\Desktop\Programmering2\VendingMachine\VendingMachine\bin\Debug\net8.0\VendingMachine.pdb
+C:\Users\alexander.blom1\Desktop\Programmering2\VendingMachine\VendingMachine\obj\Debug\net8.0\VendingMachine.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alexander.blom1\Desktop\Programmering2\VendingMachine\VendingMachine\obj\Debug\net8.0\VendingMachine.AssemblyInfoInputs.cache
+C:\Users\alexander.blom1\Desktop\Programmering2\VendingMachine\VendingMachine\obj\Debug\net8.0\VendingMachine.AssemblyInfo.cs
+C:\Users\alexander.blom1\Desktop\Programmering2\VendingMachine\VendingMachine\obj\Debug\net8.0\VendingMachine.csproj.CoreCompileInputs.cache
+C:\Users\alexander.blom1\Desktop\Programmering2\VendingMachine\VendingMachine\obj\Debug\net8.0\VendingMachine.dll
+C:\Users\alexander.blom1\Desktop\Programmering2\VendingMachine\VendingMachine\obj\Debug\net8.0\refint\VendingMachine.dll
+C:\Users\alexander.blom1\Desktop\Programmering2\VendingMachine\VendingMachine\obj\Debug\net8.0\VendingMachine.pdb
+C:\Users\alexander.blom1\Desktop\Programmering2\VendingMachine\VendingMachine\obj\Debug\net8.0\VendingMachine.genruntimeconfig.cache
+C:\Users\alexander.blom1\Desktop\Programmering2\VendingMachine\VendingMachine\obj\Debug\net8.0\ref\VendingMachine.dll

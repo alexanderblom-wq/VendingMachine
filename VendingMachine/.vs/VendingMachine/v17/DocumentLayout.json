@@ -1,0 +1,146 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alexander.blom1\\Desktop\\Programmering2\\VendingMachine\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F807B49F-2B4C-41AA-89FE-300C1B0AEA0F}|VendingMachine\\VendingMachine.csproj|c:\\users\\alexander.blom1\\desktop\\programmering2\\vendingmachine\\vendingmachine\\vendingmachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F807B49F-2B4C-41AA-89FE-300C1B0AEA0F}|VendingMachine\\VendingMachine.csproj|solutionrelative:vendingmachine\\vendingmachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F807B49F-2B4C-41AA-89FE-300C1B0AEA0F}|VendingMachine\\VendingMachine.csproj|c:\\users\\alexander.blom1\\desktop\\programmering2\\vendingmachine\\vendingmachine\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F807B49F-2B4C-41AA-89FE-300C1B0AEA0F}|VendingMachine\\VendingMachine.csproj|solutionrelative:vendingmachine\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F807B49F-2B4C-41AA-89FE-300C1B0AEA0F}|VendingMachine\\VendingMachine.csproj|c:\\users\\alexander.blom1\\desktop\\programmering2\\vendingmachine\\vendingmachine\\drink.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F807B49F-2B4C-41AA-89FE-300C1B0AEA0F}|VendingMachine\\VendingMachine.csproj|solutionrelative:vendingmachine\\drink.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F807B49F-2B4C-41AA-89FE-300C1B0AEA0F}|VendingMachine\\VendingMachine.csproj|c:\\users\\alexander.blom1\\desktop\\programmering2\\vendingmachine\\vendingmachine\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F807B49F-2B4C-41AA-89FE-300C1B0AEA0F}|VendingMachine\\VendingMachine.csproj|solutionrelative:vendingmachine\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F807B49F-2B4C-41AA-89FE-300C1B0AEA0F}|VendingMachine\\VendingMachine.csproj|c:\\users\\alexander.blom1\\desktop\\programmering2\\vendingmachine\\vendingmachine\\loadingscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F807B49F-2B4C-41AA-89FE-300C1B0AEA0F}|VendingMachine\\VendingMachine.csproj|solutionrelative:vendingmachine\\loadingscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F807B49F-2B4C-41AA-89FE-300C1B0AEA0F}|VendingMachine\\VendingMachine.csproj|c:\\users\\alexander.blom1\\desktop\\programmering2\\vendingmachine\\vendingmachine\\toy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F807B49F-2B4C-41AA-89FE-300C1B0AEA0F}|VendingMachine\\VendingMachine.csproj|solutionrelative:vendingmachine\\toy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F807B49F-2B4C-41AA-89FE-300C1B0AEA0F}|VendingMachine\\VendingMachine.csproj|c:\\users\\alexander.blom1\\desktop\\programmering2\\vendingmachine\\vendingmachine\\snack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F807B49F-2B4C-41AA-89FE-300C1B0AEA0F}|VendingMachine\\VendingMachine.csproj|solutionrelative:vendingmachine\\snack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\alexander.blom1\\Desktop\\Programmering2\\VendingMachine\\VendingMachine\\Product.cs",
+              "RelativeDocumentMoniker": "VendingMachine\\Product.cs",
+              "ToolTip": "C:\\Users\\alexander.blom1\\Desktop\\Programmering2\\VendingMachine\\VendingMachine\\Product.cs",
+              "RelativeToolTip": "VendingMachine\\Product.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:30:00.644Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Toy.cs",
+              "DocumentMoniker": "C:\\Users\\alexander.blom1\\Desktop\\Programmering2\\VendingMachine\\VendingMachine\\Toy.cs",
+              "RelativeDocumentMoniker": "VendingMachine\\Toy.cs",
+              "ToolTip": "C:\\Users\\alexander.blom1\\Desktop\\Programmering2\\VendingMachine\\VendingMachine\\Toy.cs",
+              "RelativeToolTip": "VendingMachine\\Toy.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:30:16.554Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Snack.cs",
+              "DocumentMoniker": "C:\\Users\\alexander.blom1\\Desktop\\Programmering2\\VendingMachine\\VendingMachine\\Snack.cs",
+              "RelativeDocumentMoniker": "VendingMachine\\Snack.cs",
+              "ToolTip": "C:\\Users\\alexander.blom1\\Desktop\\Programmering2\\VendingMachine\\VendingMachine\\Snack.cs",
+              "RelativeToolTip": "VendingMachine\\Snack.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:30:12.339Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoadingScreen.cs",
+              "DocumentMoniker": "C:\\Users\\alexander.blom1\\Desktop\\Programmering2\\VendingMachine\\VendingMachine\\LoadingScreen.cs",
+              "RelativeDocumentMoniker": "VendingMachine\\LoadingScreen.cs",
+              "ToolTip": "C:\\Users\\alexander.blom1\\Desktop\\Programmering2\\VendingMachine\\VendingMachine\\LoadingScreen.cs",
+              "RelativeToolTip": "VendingMachine\\LoadingScreen.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:53:33.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Drink.cs",
+              "DocumentMoniker": "C:\\Users\\alexander.blom1\\Desktop\\Programmering2\\VendingMachine\\VendingMachine\\Drink.cs",
+              "RelativeDocumentMoniker": "VendingMachine\\Drink.cs",
+              "ToolTip": "C:\\Users\\alexander.blom1\\Desktop\\Programmering2\\VendingMachine\\VendingMachine\\Drink.cs",
+              "RelativeToolTip": "VendingMachine\\Drink.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:30:20.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Vendingmachine.cs",
+              "DocumentMoniker": "C:\\Users\\alexander.blom1\\Desktop\\Programmering2\\VendingMachine\\VendingMachine\\Vendingmachine.cs",
+              "RelativeDocumentMoniker": "VendingMachine\\Vendingmachine.cs",
+              "ToolTip": "C:\\Users\\alexander.blom1\\Desktop\\Programmering2\\VendingMachine\\VendingMachine\\Vendingmachine.cs",
+              "RelativeToolTip": "VendingMachine\\Vendingmachine.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAowHMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:28:18.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alexander.blom1\\Desktop\\Programmering2\\VendingMachine\\VendingMachine\\Program.cs",
+              "RelativeDocumentMoniker": "VendingMachine\\Program.cs",
+              "ToolTip": "C:\\Users\\alexander.blom1\\Desktop\\Programmering2\\VendingMachine\\VendingMachine\\Program.cs",
+              "RelativeToolTip": "VendingMachine\\Program.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAkwGAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T07:26:31.632Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
