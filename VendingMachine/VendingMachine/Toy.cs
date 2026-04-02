@@ -8,16 +8,18 @@ namespace VendingMachine
 {
     internal class Toy : Product
     {
-
+        // för att skapa de olika toy produkterna
         public Toy(string name, int price, string description, int productnumber) : base(name, price, description, productnumber)
         {
         }
 
-        public override void Use()
+        // metod för att använda leksaken
+        public override string Use()
         {
-            Console.WriteLine("Du använder leksaken");
+            return "Du leker med leksaken";
         }
 
+        // metod för att examinera produkten
         public override void Examine()
         {
             Console.ForegroundColor = ConsoleColor.Magenta;

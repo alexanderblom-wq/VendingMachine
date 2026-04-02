@@ -8,6 +8,7 @@ namespace VendingMachine
 {
     internal class LoadingScreen
     {
+        // klass metod för att kunna använda loading screen överallt. int length är tid mellan varje punkt i millesekunder.
         public static void LoadingScreenFunc(int length)
         {
             for (int i = 0; i < 2; i++)
